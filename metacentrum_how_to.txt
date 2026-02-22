@@ -1,0 +1,30 @@
+1. ssh username@nympha.metacentrum.cz
+
+#2. module add conda-modules-py37
+
+3. Upload a file from local to remote
+scp local_path username@nympha.metacentrum.cz:remote_path
+
+4. Download a file from remote to local
+scp username@nympha.metacentrum.cz:remote_path local_path 
+
+5. How to run a script
+
+1) Create a screen session
+screen -S name_of_screen_session
+2) Submit a job
+qsub -l select=1:ncpus=1:mem=50gb -I
+3) Activate environment
+4) Run the script
+6) Optionally: Close the terminal. Session will stay alive because of screen -S name_of_screen_session
+7) Reconnect to the screen session
+screen -r name_of_screen_session
+8) finish the job
+logout
+
+
+
+
+
+
+

@@ -1,0 +1,13 @@
+.DS_Store
+**/__pycache__
+**/logs/*
+02/mnist.npz
+**/__pycache__/
+03/uppercase_data
+03/uppercase_data.zip
+*.tfrecord
+*czech_cac.zip
+*czech_pdt.zip
+*czech_pdt_analyses.zip
+*czech_cnec.zip
+*czech_cac
